@@ -25,3 +25,5 @@ target/
 dashboard/build/
 dashboard/node_modules/
 dashboard/.svelte-kit/
+config.bat
+node_modules
